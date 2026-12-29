@@ -2,7 +2,16 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/device-management.iml" filepath="$PROJECT_DIR$/.idea/modules/device-management.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/device-management.main.iml" filepath="$PROJECT_DIR$/.idea/modules/device-management.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/device-management.test.iml" filepath="$PROJECT_DIR$/.idea/modules/device-management.test.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/ems-algasensors-meta.iml" filepath="$PROJECT_DIR$/.idea/ems-algasensors-meta.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/temperature-monitoring.iml" filepath="$PROJECT_DIR$/.idea/modules/temperature-monitoring.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/temperature-monitoring.main.iml" filepath="$PROJECT_DIR$/.idea/modules/temperature-monitoring.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/temperature-monitoring.test.iml" filepath="$PROJECT_DIR$/.idea/modules/temperature-monitoring.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/temperature-processing.iml" filepath="$PROJECT_DIR$/.idea/modules/temperature-processing.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/temperature-processing.main.iml" filepath="$PROJECT_DIR$/.idea/modules/temperature-processing.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/temperature-processing.test.iml" filepath="$PROJECT_DIR$/.idea/modules/temperature-processing.test.iml" />
     </modules>
   </component>
 </project>
